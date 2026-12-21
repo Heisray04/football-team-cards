@@ -89,6 +89,7 @@ export async function retrieveClubPlayersData(inputName) {
   try {
     if (!navigator.onLine) {
       alert('No Internet Connection.');
+      helper.feedback.textContent = '';
       return;
     }
     const squadInfo = await getPlayersData(inputName);
